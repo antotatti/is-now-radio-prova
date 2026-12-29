@@ -1,0 +1,29 @@
+{
+ "name": "Is Now Radio, prova",
+ "short_name": "Is Now Radio",
+ "description": "Proposta di sito per Is Now Radio, non ufficiale",
+ "lang": "it",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#ffffff",
+ "theme_color": "#ffffff",
+ "categories": [
+  "music",
+  "entertainment"
+ ],
+ "icons": [
+  {
+   "src": "icona-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icona-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}
